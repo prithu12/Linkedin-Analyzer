@@ -232,8 +232,8 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## 👨‍💻 Author
 
 **Prithu Raj**
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/prithu-raj)
-- GitHub: [@yourusername](https://github.com/prithu12)
+- LinkedIn: [LinkedIn ](https://linkedin.com/in/prithu-raj)
+- GitHub: [@prithu12](https://github.com/prithu12)
 ---
 
 ## 🙏 Acknowledgments
